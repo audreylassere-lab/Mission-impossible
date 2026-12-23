@@ -15,4 +15,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "MissionImpossible"
-include(":app")
+include(":application")
